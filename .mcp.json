@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "instantly": {
+      "type": "http",
+      "url": "https://mcp.instantly.ai/mcp",
+      "headers": {
+        "Authorization": "${ODhiYWUwZWMtMDI3ZC00YmJlLWI2YTYtNjkwYzg0NTE2MDJiOmJLbVdWc0JqaWV6aQ==}"
+      }
+    },
+    "icypeas": {
+      "command": "node",
+      "args": [
+        "mcp-servers/icypeas/dist/index.js"
+      ],
+      "env": {
+        "ICYPEAS_API_KEY": "${97c8da161f8244ba95f3fa968cb5220f565560ea9ccb44d7aa3b5ae8a02bba09}"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "icypeas-mcp",
+  "version": "1.2.0",
+  "description": "MCP server for Icypeas API integration. Find companies/people with URNs, count for TAM validation, and find work emails.",
+  "type": "module",
+  "bin": {
+    "icypeas-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.4.1",
+    "axios": "^1.6.2",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

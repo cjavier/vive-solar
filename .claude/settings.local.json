@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(wc:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "WebFetch",
+      "Bash(chmod:*)",
+      "mcp__instantly__list_campaigns",
+      "mcp__instantly__list_accounts",
+      "mcp__instantly__get_server_info",
+      "mcp__instantly__count_unread_emails",
+      "mcp__instantly__list_lead_lists",
+      "mcp__instantly__list_background_jobs",
+      "mcp__instantly__get_account",
+      "mcp__instantly__get_campaign",
+      "mcp__instantly__get_campaign_analytics",
+      "mcp__instantly__get_daily_campaign_analytics",
+      "mcp__instantly__list_leads",
+      "mcp__instantly__list_emails",
+      "mcp__instantly__get_warmup_analytics",
+      "mcp__instantly__get_lead",
+      "mcp__instantly__get_email",
+      "mcp__instantly__search_campaigns_by_contact",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebSearch",
+      "WebFetch(domain:api.github.com)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(git checkout:*)",
+      "mcp__icypeas__icypeas_find_companies_count",
+      "Bash(node -e:*)",
+      "mcp__icypeas__icypeas_find_people_count",
+      "mcp__icypeas__icypeas_find_companies",
+      "Bash(npx tsc)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "instantly"
+  ]
+}
